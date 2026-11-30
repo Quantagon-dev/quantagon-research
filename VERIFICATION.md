@@ -1,0 +1,4 @@
+# Local verification — 2026-11-30
+
+Source: Quantagon-Phase2-Security-Hardening.zip, public/research directory.
+Node.js v22.16.0. `node skills/quantagon-play/scripts/demo.js 4` completed 16 matches, 16 score audits passed, greedy challenger tie-adjusted win share 0.125, mean rank 3.375. This is a smoke test, not scientific validation. The four original research files match the SHA-256 values in the historical manifest. The browser HTML hash in that manifest differs from the later HTML in the security-hardening archive; the browser HTML is not included here. No claims are made about live deployment, external LLM play, or comprehensive security review. No hosted server code or configuration is included. The skill uses the published Agent Skills frontmatter conventions; compatibility with individual clients has not been tested.

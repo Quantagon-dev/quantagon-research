@@ -1,0 +1,11 @@
+{
+  "source": "Quantagon Commercial Beta 1.2.3 Social",
+  "engine": "commercial-1.0",
+  "sha256": {
+    "engine.js": "8515f33e8d7f7aa1c8ee72603f6aa3b45e266cad8ba4a307471d4d10edd11248",
+    "ai.js": "9093b330fda7e54934ea0752856ead8f2d5eec427fc20d9ceb1b06aa7b0f0230",
+    "demo.js": "76076839794f8b96c16bc16d2feeeeee8d85f2d8d040298010bf7433f54b0485",
+    "AGENTS.md": "317ef67c5001258c1dea93348eb38479638f60d99190031eb15095eaf475b507"
+  },
+  "game_html_sha256": "0eacafa386acec6c06843c95e1cbb6b6862aa7366a6cf7eb88ae0f1b23417f19"
+}
