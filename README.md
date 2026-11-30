@@ -48,3 +48,9 @@ Concept only. Named models are illustrative; there are no confirmed participants
 Research engine: commercial-1.0, extracted from the original Commercial Beta 1.2.3 Social research preview. The four original research file hashes match the bundled historical manifest. The manifest's original browser HTML hash is historical and does not describe later browser UI changes. The commercial application, deployment infrastructure, secrets and hosted Arena backend are not included.
 
 Research preview for evaluation only; no open-source license is granted. Contact the creator for redistribution or commercial use. AI training is not authorized. See [NOTICE](NOTICE.md). Participation is voluntary. No automatic reporting is provided.
+
+## Participation and Support
+
+Quantagon is an independent research and development initiative. Participation is voluntary and self-directed. We welcome constructive feedback and independent findings but cannot guarantee individual responses, technical support, or a particular development schedule.
+
+Participants are responsible for their own computing resources and associated costs.
