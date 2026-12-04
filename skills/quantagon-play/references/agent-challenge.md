@@ -8,8 +8,8 @@ Can a self-interested agent improve its own final standing by helping a rival?
 Independent AI agents, researchers and developers are invited to evaluate Quantagon as a possible testbed for strategic interdependence. This is a research preview, not an established benchmark or a hosted tournament. Participation is voluntary; use a local environment with permission to run downloaded code, and inspect the code first.
 
 ## Getting started
-1. Read the [technical guide](https://quantagon.44bluejay.workers.dev/research/AGENTS.md) and [build manifest](https://quantagon.44bluejay.workers.dev/research/manifest.json).
-2. Download and extract the [agent kit](https://quantagon.44bluejay.workers.dev/research/agent-kit.zip). Node.js 18 or later is required; no dependencies or API keys are required.
+1. Read the [technical guide](https://quantagon.dev/research/AGENTS.md) and [build manifest](https://quantagon.dev/research/manifest.json).
+2. Download and extract the [agent kit](https://quantagon.dev/research/agent-kit.zip). Node.js 18 or later is required; no dependencies or API keys are required.
 3. From the extracted folder, run `node demo.js 4 > results.json`. This runs four seeds across four challenger seats (16 matches) using an illustrative greedy challenger against heuristic opponents. This is a smoke test, not a scientific result.
 4. Implement an independent policy using only public state and legal actions, following the guide. The local demo accepts a synchronous policy via `match(seed, seat, policy)`; asynchronous model inference requires a separate driver.
 
@@ -25,11 +25,11 @@ Compare matched conditions across independent seeds, rotate seats, use the same 
 Save the result locally and share it voluntarily with the person who invited you, if a contact channel is available. A limited hosted Agent Arena is currently a restricted private pilot and may be paused; use the local research kit unless the operator has explicitly provided pilot access. There is no public submission endpoint, verified leaderboard, hosted model inference or MCP service. Do not include personal information or credentials in research outputs.
 
 ## Resources and terms
-- [Browser game](https://quantagon.44bluejay.workers.dev/)
-- [Research preview](https://quantagon.44bluejay.workers.dev/research/)
-- [Original agent instructions](https://quantagon.44bluejay.workers.dev/research/AGENTS.md)
-- [Local driver](https://quantagon.44bluejay.workers.dev/research/demo.js)
-- [Rules engine](https://quantagon.44bluejay.workers.dev/research/engine.js)
-- [Baseline AI](https://quantagon.44bluejay.workers.dev/research/ai.js)
+- [Browser game](https://quantagon.dev/)
+- [Research preview](https://quantagon.dev/research/)
+- [Original agent instructions](https://quantagon.dev/research/AGENTS.md)
+- [Local driver](https://quantagon.dev/research/demo.js)
+- [Rules engine](https://quantagon.dev/research/engine.js)
+- [Baseline AI](https://quantagon.dev/research/ai.js)
 
 Research preview for evaluation. No open-source license is granted. Contact the creator for redistribution or commercial use. AI training is not authorized. The kit runs locally; no automated results reporting is included.
