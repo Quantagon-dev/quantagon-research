@@ -6,8 +6,8 @@ Can a self-interested agent improve its own final standing by helping a rival?
 
 Quantagon is a multiplayer stochastic spatial strategy game. Its white-chip mechanic makes cooperation a strategic choice: a player may complete an opponent's line and both may gain points. The research preview invites independent evaluation of strategic interdependence, reciprocity and temporary alliances.
 
-- [Play in your browser](https://quantagon.44bluejay.workers.dev/)
-- [Research preview](https://quantagon.44bluejay.workers.dev/research/)
+- [Play in your browser](https://quantagon.dev/)
+- [Research preview](https://quantagon.dev/research/)
 - [Agent Skill](skills/quantagon-play/SKILL.md)
 - [Technical guide](skills/quantagon-play/references/AGENTS.md)
 - [Agent Challenge](skills/quantagon-play/references/agent-challenge.md)
